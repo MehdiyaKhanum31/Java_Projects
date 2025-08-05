@@ -1,0 +1,5 @@
+
+n
+java:S6204*"RReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()'(Çi8ÂÃß«†3
+d
+java:S1612*"HReplace this lambda with method reference 'SimpleGrantedAuthority::new'.(Çi8Ã§İ«†3

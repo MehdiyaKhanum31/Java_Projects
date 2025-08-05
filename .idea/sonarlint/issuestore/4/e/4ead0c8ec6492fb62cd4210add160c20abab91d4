@@ -1,0 +1,11 @@
+
+q	java:S116"URename this field "SECRET_KEY" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(´©Äö8‰­‚¬†3
+{	java:S116"ZRename this field "EXPIRATION_TIME" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(½¶Äıÿÿÿÿ8Š­‚¬†3
+>
+java:S1170"!Make this final field static too.(´©Äö8‹­‚¬†3
+C
+java:S1170"!Make this final field static too.(½¶Äıÿÿÿÿ8‹­‚¬†3
+S
+java:S6437"6Revoke and change this password, as it is compromised.(›ÈÚ8œ­‚¬†3
+X
+java:S6437+"6Revoke and change this password, as it is compromised.(¨‚à˜úÿÿÿÿ8­­‚¬†3
